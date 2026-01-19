@@ -1,0 +1,37 @@
+{
+  "name": "@adnanghani07/iana-timezone-utils",
+  "version": "1.0.0",
+  "description": "Canonical IANA timezone utilities with legacy mapping, DST helpers, and abbreviations",
+  "keywords": [
+    "timezone",
+    "iana",
+    "dst",
+    "canonical",
+    "tz"
+  ],
+  "author": "Adnan Ghani <agadnanrocks07@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AdnanGhani07/iana-timezone-utils.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AdnanGhani07/iana-timezone-utils/issues"
+  },
+  "homepage": "https://github.com/AdnanGhani07/iana-timezone-utils#readme",
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "sideEffects": false,
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts"
+  },
+  "devDependencies": {
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3"
+  }
+}
