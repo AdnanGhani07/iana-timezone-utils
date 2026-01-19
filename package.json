@@ -1,6 +1,6 @@
 {
   "name": "@adnanghani07/iana-timezone-utils",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Canonical IANA timezone utilities with legacy mapping, DST helpers, and abbreviations",
   "keywords": [
     "timezone",
