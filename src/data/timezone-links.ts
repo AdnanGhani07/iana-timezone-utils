@@ -2063,14 +2063,6 @@ export const CANONICAL_TIMEZONES: TimezoneMeta[] = [
     has_dst: false,
   },
   {
-    name: "Asia/Kolkata",
-    std_offset: 330,
-    dst_offset: 330,
-    std_abbr: "GMT+5:30",
-    dst_abbr: "GMT+5:30",
-    has_dst: false,
-  },
-  {
     name: "Asia/Chita",
     std_offset: 540,
     dst_offset: 540,
@@ -2236,6 +2228,14 @@ export const CANONICAL_TIMEZONES: TimezoneMeta[] = [
     dst_offset: 540,
     std_abbr: "GMT+9",
     dst_abbr: "GMT+9",
+    has_dst: false,
+  },
+  {
+    name: "Asia/Kolkata",
+    std_offset: 330,
+    dst_offset: 330,
+    std_abbr: "GMT+5:30",
+    dst_abbr: "GMT+5:30",
     has_dst: false,
   },
   {
